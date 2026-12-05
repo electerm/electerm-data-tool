@@ -1,6 +1,6 @@
 # Electerm 数据工具
 
-[English README](./README.md)
+[English README](./README.md) · [Electerm 文档](https://docs.electerm.org)
 
 一个用于管理 Electerm 应用数据的命令行工具，支持从 v1 (NeDB) 到 v2 (SQLite) 的数据库迁移，以及数据导出。
 
